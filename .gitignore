@@ -1,0 +1,29 @@
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# --- Python / Django ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+backend/db.sqlite3
+backend/sent_emails/
+backend/staticfiles/
+
+# --- Secrets & local config (never commit these) ---
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

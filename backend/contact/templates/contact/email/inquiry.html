@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <body style="margin:0;padding:0;background:#f3f1f9;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#141223;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f1f9;padding:32px 12px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #e4defa;">
+            <tr>
+              <td style="background:#141223;padding:28px 32px;">
+                <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a77bff;font-weight:600;">New website inquiry</div>
+                <div style="font-size:24px;line-height:1.3;color:#ffffff;font-weight:700;margin-top:8px;">{{ submission.name }} wants to talk about<br><span style="color:#a77bff;">{{ service_label }}</span></div>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:28px 32px 8px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:15px;line-height:1.5;">
+                  <tr>
+                    <td style="padding:10px 0;width:110px;color:#6b6585;border-bottom:1px solid #eee9fb;">Name</td>
+                    <td style="padding:10px 0;font-weight:600;border-bottom:1px solid #eee9fb;">{{ submission.name }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:10px 0;color:#6b6585;border-bottom:1px solid #eee9fb;">Email</td>
+                    <td style="padding:10px 0;font-weight:600;border-bottom:1px solid #eee9fb;"><a href="mailto:{{ submission.email }}" style="color:#7d33ff;text-decoration:none;">{{ submission.email }}</a></td>
+                  </tr>
+                  <tr>
+                    <td style="padding:10px 0;color:#6b6585;border-bottom:1px solid #eee9fb;">Company</td>
+                    <td style="padding:10px 0;border-bottom:1px solid #eee9fb;">{{ submission.company|default:"—" }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:10px 0;color:#6b6585;border-bottom:1px solid #eee9fb;">Service</td>
+                    <td style="padding:10px 0;border-bottom:1px solid #eee9fb;">{{ service_label }}</td>
+                  </tr>
+                  <tr>
+                    <td style="padding:10px 0;color:#6b6585;">Budget</td>
+                    <td style="padding:10px 0;">{{ budget_label }}</td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:8px 32px 8px;">
+                <div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#6b6585;font-weight:600;margin-bottom:10px;">Message</div>
+                <div style="background:#f7f5fd;border-left:3px solid #7d33ff;border-radius:8px;padding:16px 18px;font-size:15px;line-height:1.65;white-space:pre-wrap;">{{ submission.message }}</div>
+              </td>
+            </tr>
+            <tr>
+              <td align="left" style="padding:24px 32px 8px;">
+                <a href="mailto:{{ submission.email }}?subject=Re:%20Your%20inquiry%20to%20SofticHub" style="display:inline-block;background:#7d33ff;color:#ffffff;text-decoration:none;font-weight:600;font-size:15px;padding:13px 24px;border-radius:10px;">Reply to {{ submission.name }}</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:20px 32px 28px;font-size:12px;color:#8a85a3;line-height:1.6;">
+                Reference #{{ submission.pk }} · Received {{ submitted_at }}<br>
+                Sent automatically by the SofticHub website contact form. Replying to this email writes directly to the visitor.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

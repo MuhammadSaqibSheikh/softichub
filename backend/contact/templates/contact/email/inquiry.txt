@@ -1,0 +1,18 @@
+{% autoescape off %}NEW WEBSITE INQUIRY — SofticHub
+=================================
+
+Name:     {{ submission.name }}
+Email:    {{ submission.email }}   (reply to this email to respond)
+Company:  {{ submission.company|default:"—" }}
+Service:  {{ service_label }}
+Budget:   {{ budget_label }}
+
+Message
+-------
+{{ submission.message }}
+
+---------------------------------
+Reference #{{ submission.pk }} · Received {{ submitted_at }}
+IP: {{ submission.ip_address|default:"unknown" }}
+Sent automatically by the SofticHub website contact form.
+{% endautoescape %}
