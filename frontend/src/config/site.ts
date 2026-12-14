@@ -9,9 +9,9 @@ export const siteConfig: SiteConfig = {
     "SofticHub is an AI and technology company building intelligent SaaS products, AI agents, business automation systems and modern digital experiences.",
   // Placeholders — replace with your real details (see README → "Customising content").
   contact: {
-    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "hello@softichub.com",
-    phone: "+00 000 000 0000",
-    location: "Your City, Country",
+    email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "info@softichub.com",
+    phone: "+92-308-3940742",
+    location: "Site Area Kotri, Hyderabad, Pakistan",
   },
   // Placeholders — point these at your real profiles.
   socials: [
